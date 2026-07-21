@@ -1,0 +1,18 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE folders
+.vscode/
+.idea/
+
+# Model weights
+yolov8n.pt
+
+# Generated logs, reports and screenshots
+reports/
+screenshots/
